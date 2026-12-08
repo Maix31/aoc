@@ -41,6 +41,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "aoc2026"
+version = "0.1.0"
+dependencies = [
+ "criterion",
+ "rayon",
+]
+
+[[package]]
 name = "autocfg"
 version = "1.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
